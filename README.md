@@ -1,1 +1,1 @@
-# ccf_bthn_gn_comp
+Data and analysis files for "Evaluating Baited Tandem Hoop Nets and Gill Nets for Sampling Channel Catfish in Small Kansas Impoundments" to be submitted to Transactions of the Kansas Academy of Science for publication consideration.
