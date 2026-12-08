@@ -196,10 +196,9 @@ plottot=ggplot(compdat,aes(x=bthn_cpe_tot,y=gn_cpe_tot))+
                   expand=F)+
   pubtheme
 
-ggsave(plot=plottot,"obj 1-cpe/cpe1.png",width=8,height=4,units="in",bg="white")
 ################################################################################
 ################################################################################
-## If we want to include catch of legal-to-harvest fish
+## Include catch of legal-to-harvest fish
 #####################################
 ## Fit linear model for CPE380
 mod380=lm(gn_cpe_380~bthn_cpe_380,data=compdat)
@@ -232,4 +231,4 @@ plot380=ggplot(compdat,aes(x=bthn_cpe_380,y=gn_cpe_380))+
 
 ## Combine and export CPE plots
 plotout=plottot/plot380
-ggsave(plot=plotout,"obj 1-cpe/cpe2.png",height=6,width=8,units="in",bg="white")
+ggsave(plot=plotout,"obj 1-cpe/cpe.png",height=6,width=8,units="in",bg="white")
